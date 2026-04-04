@@ -19,24 +19,53 @@
                     </div>
                     <ul class="nav__links">
                         <li>
-                            <a href="#" class="nav__link">About</a>
+                            <a href="#Features" class="nav__link">About</a>
                         </li>
                         <li>
                             <a href="#" class="nav__link no__cursor">Blog</a>
                         </li>
                         <li>
-                            <a href="#" class="nav__link no__cursor">Pricing</a>
+                            <a href="#pricing" class="nav__link no__cursor">Pricing</a>
                         </li>
                         <li>
-                            <a href="#" class="nav__link no__cursor">Contact Us</a>
+                            <a href="#getstarted" class="nav__link no__cursor">Contact Us</a>
                         </li>
                         <li>
                             <a href="#" class="nav__link no__cursor">Login</a>
                         </li>
                         <li>
-                            <a href="#features" class="nav__link nav__link--primary">Sign Up</a>
+                            <a href="#getstarted" class="nav__link nav__link--primary">Sign Up</a>
                         </li>
                     </ul>
+                    <button class="btn__menu" onclick="openMenu()">
+                        <i class="fa-solid fa-bars"></i>  
+                    </button>
+                    <div class="menu__backdrop">
+                        <button class="btn__menu btn__menu--close" onclick="closeMenu()">
+                            <i class="fa-solid fa-xmark"></i>
+                        </button>
+                        <ul class="menu__links">
+                            <li class="menu__list">
+                                <a href="#Features" class="menu__link" onclick="closeMenu()">About</a>
+                            </li>
+                            <li class="menu__list">
+                                <a href="#" class="menu__link" onclick="closeMenu()">Blog</a>
+                            </li>
+                            <li class="menu__list">
+                                <a href="#pricing" class="menu__link no__cursor" onclick="closeMenu()">Pricing</a>
+                            </li>
+                            <li class="menu__list">
+                                <a href="#getstarted" class="menu__link no__cursor" onclick="closeMenu()">Contact Us</a>
+                            </li>
+                            <li class="menu__list">
+                                <a href="#" class="menu__link no__cursor" onclick="closeMenu()">Login</a>
+                            </li>
+                            <li class="menu__list">
+                                <a href="#getstarted" class="menu__link no__cursor" onclick="closeMenu()">Sign Up</a>
+                            </li>
+                        </ul>
+                    </div>
+            </div>
                 </div>
             </div>
         </nav>
@@ -140,9 +169,9 @@
         <div class="quality__container">
             <div class="row quality__row">
                 <div class="quality__content">
-                    <h2 class="features__heading"><span class="purple">QUALITY WORK</span></h2>
+                    <h2 class="quality__header"><span class="purple">QUALITY WORK</span></h2>
                     <div class="quality__info">
-                        <h1 class="quality__heading">Designed & Developed by <span class="purple">Professionals</span></h1>
+                        <h1 class="quality__heading">Designed & Developed by <span class="purple">Professionals.</span></h1>
                         <p class="quality__paragraph">Our templates are easy to setup, understand and customize. Fully modular components with a variety of pages and components.</p>
                     </div>
                     <div class="quality__btn">
@@ -186,7 +215,7 @@
                     </svg>
                 </div>
                 <div class="steps__content">
-                    <h2 class="features__heading"><span class="purple">STEPS</span></h2>
+                    <h2 class="steps__header"><span class="purple">STEPS</span></h2>
                     <h1 class="steps__heading">Easy to <span class="purple">Get Started.</span></h1>
                     <div class="steps__list">
                         <div class="step">
@@ -381,7 +410,7 @@
             </div>
         </div>
     </section>
-    <section id="Get Started">
+    <section id="getstarted">
         <div class="started__container">
             <div class="start__cont">
                     <svg viewBox="0 0 600 600" class="start__blob--1">
